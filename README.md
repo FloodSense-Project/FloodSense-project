@@ -15,6 +15,8 @@ O projeto tem como objetivo contribuir para prevenção de **desastres naturais 
 
 Link do video demonstrativo do aplicativo e breve explicação das tecnologias usadas: 
 
+Link do 2 video video explicativo do aplicativo, explicando tudo sobre o projeto (em desenvolvimento):
+
 ##
 ### Aplicação da ODS 13 dentro do projeto FloodSense
 A ODS 13 — Ação Contra a Mudança Global do Clima será aplicada à FloodSense por meio do desenvolvimento de soluções voltadas à prevenção e redução dos impactos causados por enchentes. A empresa utilizará tecnologia e inteligência artificial para monitorar riscos, analisar dados climáticos e emitir alertas antecipados à população, permitindo que as pessoas tenham mais tempo para se preparar e buscar locais seguros.
