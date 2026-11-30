@@ -15,7 +15,7 @@ O projeto tem como objetivo contribuir para prevenção de **desastres naturais 
 
 Link do video demonstrativo do aplicativo e breve explicação das tecnologias usadas: 
 
-Link do 2 video video explicativo do aplicativo, explicando tudo sobre o projeto (em desenvolvimento):
+Link do segundo video do aplicativo, explicando tudo sobre o projeto (em desenvolvimento):
 
 ##
 ### Aplicação da ODS 13 dentro do projeto FloodSense
