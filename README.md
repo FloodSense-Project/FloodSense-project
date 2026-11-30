@@ -13,7 +13,7 @@ O aplicativo contará com **inteligência artificial** para análisar as imagens
 
 O projeto tem como objetivo contribuir para prevenção de **desastres naturais causados por enchentes**, permitindo o monitoramento do nível da água em áreas de risco e auxiliando na tomada de decisões para **proteção da população**.
 
-Link do video demonstrativo do aplicativo e breve explicação das tecnologias usadas: 
+Link do video demonstrativo do aplicativo e breve explicação das tecnologias usadas: https://youtu.be/ySXOpZjYw2A
 
 Link do segundo video do aplicativo, explicando tudo sobre o projeto (em desenvolvimento):
 
