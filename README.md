@@ -94,6 +94,15 @@ Usuários e Autoridades → acompanham informações e tomada de decisão.
       <br>Tinkercad
     </td>
     </td>
+        <td align="center" width="96">
+          <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/dart/dart-plain-wordmark.svg" alt="icon" width="65" height="65" />
+      <br>Dart
+        <td align="center" width="96">
+          <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/flutter/flutter-plain.svg" alt="icon" width="65" height="65" />
+      <br>Flutter
+           <td align="center" width="96">
+          <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/supabase/supabase-original.svg" alt="icon" width="65" height="65" />
+      <br>Supabase
  </tr>
 </table>
 
