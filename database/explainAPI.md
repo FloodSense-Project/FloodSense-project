@@ -13,7 +13,7 @@ A nossa API é uma **função que roda na nuvem do Supabase** (uma *Edge Functio
 
 * **Onde ela fica?** Direto no servidor do Supabase (não precisa de nenhum computador ligado).
 
-* **Qual a função dela?** Receber a foto enviada pelo usuário, perguntar para a IA se é um alagamento de verdade e devolve a resposta para o celular.
+* **Qual a função dela?** Receber a foto enviada pelo usuário, perguntar para a IA se é um alagamento de verdade, buraco, buiero entupido e outras situações que possam representar uma possivel situação que acabe virando um risco de enchente ou alagamento e, devolve a resposta para a interface do aplicativo responsável por mostrar o resultado da ocorrencia.
 
 ## O Passo a Passo do Código (Como a mágica acontece)
 
@@ -25,13 +25,13 @@ O aplicativo em Flutter envia a foto tirada pelo usuário convertida em texto (f
 
 2. ### Buscar a Chave de Segurança
 
-Para conversar com a IA do Google, é necessária uma chave secreta (`GEMINI_API_KEY`). A API busca essa chave salva nos cofres seguros do Supabase (*Secrets*).
+Para conversar com a IA do Google ou as outras duas, é necessária uma chave secreta. A API busca essa chave salva nos cofres seguros do Supabase (*Secrets*).
 
-**Segurança:** Como a chave fica no servidor, ninguém consegue roubá-la pelo aplicativo.
+**Segurança:** Como a chave fica no servidor do Supabase e somente uma pessoa tem acesso a essas chaves e todo o Backend do projeto, ninguém consegue "roubá-la" pelo aplicativo, devido ao fato das responsábilidades estarem separadas, levando em conta as posíveis atualizações, features e crescimento do projeto futuramente.
 
 3. ### Fazer a Pergunta para o Gemini
 
-A API envia a foto para o **Gemini 1.5 Flash** junto com uma instrução estrita (o *prompt*):
+A API envia a foto para o banco de dados do suapabase junto com uma instrução estrita (o *prompt*):
 
 > *"Analise esta imagem e me diga se ela mostra um alagamento, buraco, entulho ou outro problema urbano. Responda apenas em formato JSON."*
 
@@ -56,7 +56,7 @@ A API responde para o celular uma mensagem simples contendo:
                                                  │
                                          [3. Pergunta se é Alagamento]
                                                  ▼
-                                           🤖 Google Gemini IA
+                                           🤖 APIs das IAs
                                                  │
                                          [4. Analisa a Imagem]
                                                  ▼
@@ -67,10 +67,8 @@ A API responde para o celular uma mensagem simples contendo:
 
 ## 🎯 Por que usamos essa abordagem?
 
-1. **Mais Rápido:** O modelo Gemini 1.5 Flash responde em poucos segundos.
+1. **Sem Custos:** Utiliza a cota gratuita oficial do Google AI Studio.
 
-2. **Sem Custos:** Utiliza a cota gratuita oficial do Google AI Studio.
+2. **Seguro:** A chave da IA nunca sai do servidor.
 
-3. **Seguro:** A chave da IA nunca sai do servidor.
-
-4. **Prático:** Não precisamos deixar nenhum servidor local rodando no computador e não compromente o computador e credenciais de ninguem envolvido com o projeto.
+3. **Prático:** Não precisamos deixar nenhum servidor local rodando no computador e não compromente o computador e credenciais de ninguem envolvido com o projeto.
