@@ -2,7 +2,7 @@
 
 Este documento explica o funcionamento da nossa **API de Inteligência Artificial** (Supabase Edge Function), responsável por analisar as fotos enviadas pelo aplicativo **FloodSense**.
 
-**OBS**: Tivemos varios problemas com a APi do GEMINI, então colocamos mais 3 APIs de outras inteligências artificiais atuando juntas.
+**OBS**: Tivemos varios problemas com a APi do GEMINI, então colocamos mais 2 APIs de outras inteligências artificiais atuando juntas.
 caso aconteça algum problema com umas das 3, as outras duas assumem o comando.
 
 APIs usadas: GEMINI, Groq, OpenRouter.
